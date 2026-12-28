@@ -59,6 +59,11 @@ public class VillagerTradeInit {
 
             trades.get(1).add((e, r) -> new MerchantOffer(
                     new ItemCost(ItemInit.CUSTOMMADE_TICKET.get()),
+                    new ItemStack(ItemInit.MODIFICATION_STRIPPER.get()),
+                    2, 20, 0.05F));
+
+            trades.get(1).add((e, r) -> new MerchantOffer(
+                    new ItemCost(ItemInit.CUSTOMMADE_TICKET.get()),
                     new ItemStack(ItemInit.IGNITION_STRING.get()),
                     2, 20, 0.05F));
 

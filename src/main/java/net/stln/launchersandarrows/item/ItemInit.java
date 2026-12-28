@@ -3,6 +3,7 @@ package net.stln.launchersandarrows.item;
 import net.minecraft.world.item.ArrowItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.DispenserBlock;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -209,8 +210,27 @@ public class ItemInit {
     public static final DeferredItem<Item> CUSTOMMADE_TICKET = ITEMS.registerItem("custommade_ticket",
             Item::new, new Item.Properties());
 
+    public static final DeferredItem<Item> MODIFICATION_STRIPPER = ITEMS.registerItem("modification_stripper",
+            ModificationStripperItem::new, new Item.Properties());
+
     public static void register(IEventBus eventBus){
         ITEMS.register(eventBus);
+    }
+
+    public static void registerArrowDispenserBehaviors() {
+        DispenserBlock.registerProjectileBehavior(FLAME_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(FREEZING_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(LIGHTNING_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(CORROSIVE_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(FLOOD_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(REVERBERATING_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(WAVE_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(PIERCING_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(HOMING_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(GLITCH_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(TAILWIND_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(LINEAR_ARROW.get());
+        DispenserBlock.registerProjectileBehavior(BURST_ARROW.get());
     }
 
     public static void registerAttributeEffects() {

@@ -102,6 +102,8 @@ public class CreativeTabInit {
 
                 output.accept(ItemInit.METAL_ARROWHEAD);
                 output.accept(ItemInit.CUSTOMMADE_TICKET);
+
+                output.accept(ItemInit.MODIFICATION_STRIPPER);
             }).build());
 
     public static void register(IEventBus eventBus){

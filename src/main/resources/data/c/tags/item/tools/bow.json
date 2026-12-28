@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "launchers_and_arrows:long_bow",
+    "launchers_and_arrows:rapid_bow",
+    "launchers_and_arrows:modular_bow",
+    "launchers_and_arrows:multishot_bow",
+    "launchers_and_arrows:mechanical_bow",
+    "launchers_and_arrows:rainshot_bow"
+  ]
+}
